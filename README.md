@@ -1,11 +1,8 @@
-# 2.4GHz-pHEMT-LNA
-Design, layout, and Harmonic Balance simulation of a 2.4 GHz Low-Noise Amplifier (ATF-2110/2111 pHEMT) in Keysight ADS.
+
 @'
 # Design, Layout, and Simulation of a 2.4 GHz Low-Noise Amplifier (LNA)
 
-**Authors:** Prayash Sahoo (123EE0327) & Abinash Sahu (123EE0328)  
-**Supervisor:** Prof. Rakesh Sinha  
-**Institution:** Department of Electrical Engineering, National Institute of Technology (NIT) Rourkela  
+**Authors:** Prayash Sahoo 
 **EDA Tool:** Keysight Advanced Design System (ADS)
 
 📄 **[Download / View the Full Project Report (PDF)](docs/LNA_final.pdf)**
