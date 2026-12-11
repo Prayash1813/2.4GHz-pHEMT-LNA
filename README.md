@@ -1,5 +1,4 @@
 
-@'
 # Design, Layout, and Simulation of a 2.4 GHz Low-Noise Amplifier (LNA)
 
 **Authors:** Prayash Sahoo 
